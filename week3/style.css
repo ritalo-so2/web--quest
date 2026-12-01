@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 24px;
+}
+
+.box {
+    width: 180px;
+    height: 180px;
+    background-color: lightblue;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#box1{
+    background-color: lightgreen
+    
+}
