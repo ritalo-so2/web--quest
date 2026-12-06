@@ -11,11 +11,17 @@
     height: 180px;
     background-color: lightblue;
     border-radius: 12px;
+    transition: transform 0.2s ease;
 
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
+.box:hover {
+    transform: scale(1.05);
+}
+
 #box1{
     background-color: lightgreen
     
